@@ -60,8 +60,3 @@ cd frontend
 npm install
 npm run dev
 ```
-
----
-
-## Team
-Developed as a 3-member B.Tech Information Technology final-year major project at **Sreenidhi Institute of Science and Technology (JNTUH), Hyderabad**.
