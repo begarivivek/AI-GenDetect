@@ -39,3 +39,29 @@ AI-GenDetect/
 ├── frontend/            # React + Tailwind CSS dashboard UI
 ├── notebooks/           # Google Colab training notebook
 └── scripts/             # Evaluation, visualization, and API testing scripts
+```
+
+---
+
+## Getting Started
+
+> **Note:** Large raw datasets (`CIFAKE`) and trained model weight files (`.pth`) are excluded from this repository via `.gitignore`. You can train or export weights using `notebooks/train_on_colab.ipynb`.
+
+### 1. Backend Setup
+```bash
+cd backend
+pip install -r requirements.txt
+python run.py
+```
+
+### 2. Frontend Setup
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+---
+
+## Team
+Developed as a 3-member B.Tech Information Technology final-year major project at **Sreenidhi Institute of Science and Technology (JNTUH), Hyderabad**.
