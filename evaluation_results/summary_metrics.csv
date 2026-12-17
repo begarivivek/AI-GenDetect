@@ -1,0 +1,6 @@
+Metric,CIFAKE,Tiny GenImage
+Accuracy (%),97.23,90.40
+Precision,0.9654,0.8708
+Recall,0.9802,0.9488
+F1-Score,0.9727,0.9081
+Specificity,0.9643,0.8592

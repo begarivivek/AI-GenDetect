@@ -1,0 +1,64 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# React / Node
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets and test images
+datasets/
+test images/
+
+# Model weights (review before publishing)
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime storage
+storage/uploads/*
+storage/heatmaps/*
+storage/overlays/*
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Training outputs
+runs/
+wandb/
+tensorboard/
+checkpoints/
+
+# Archives
+*.zip

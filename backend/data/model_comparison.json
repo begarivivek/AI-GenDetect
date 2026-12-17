@@ -1,0 +1,29 @@
+{
+    "baseline_cnn": {
+        "name": "Baseline CNN",
+        "accuracy_cifake": 92.89,
+        "accuracy_genimage": 70.0,
+        "precision": 0.915,
+        "recall": 0.9469,
+        "f1_score": 0.9306,
+        "description": "Simple CNN - fast but lower generalization"
+    },
+    "resnet50": {
+        "name": "ResNet50",
+        "accuracy_cifake": 96.78,
+        "accuracy_genimage": 88.4,
+        "precision": 0.9732,
+        "recall": 0.9625,
+        "f1_score": 0.9678,
+        "description": "Deep residual network - strong performance"
+    },
+    "efficientnet": {
+        "name": "EfficientNet-B0",
+        "accuracy_cifake": 97.09,
+        "accuracy_genimage": 92.0,
+        "precision": 0.9563,
+        "recall": 0.9855,
+        "f1_score": 0.9707,
+        "description": "Efficient scaling - best performance"
+    }
+}
